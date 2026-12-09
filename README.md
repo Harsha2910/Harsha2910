@@ -4,7 +4,7 @@
 <h3 align="left">About Me</h3>
 
 <p align="left">
-I hold a Master's degree in Data Science from Indiana University Bloomington and a Bachelor's degree in Computer Science Engineering. My experience spans Generative AI, Large Language Models, Machine Learning, Computer Vision, Data Analytics, and Cloud Computing. I enjoy transforming complex data into actionable insights and developing AI powered applications that solve real-world business problems. I am currently seeking full time opportunities in Data Science, AI/ML Engineering, and Data Analytics.
+I hold a Master's degree in Data Science from Indiana University Bloomington and a Bachelor's degree in Computer Science Engineering. My experience spans Generative AI, Large Language Models, Machine Learning, Computer Vision, Data Analytics, and Cloud Computing. I enjoy transforming complex data into actionable insights and developing AI powered applications that solve real world business problems. I am currently seeking full time opportunities in Data Science, AI/ML Engineering, and Data Analytics.
 </p>
 
 ###
