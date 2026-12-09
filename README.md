@@ -7,10 +7,7 @@ I hold a Master's degree in Data Science from Indiana University Bloomington and
 
 ###
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harsha2910&show_icons=true&include_all_commits=true&theme=dracula" height="150" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsha2910&layout=compact&langs_count=5&theme=dracula" height="150" alt="Most used languages" />
-</div>
+
 
 ###
 
