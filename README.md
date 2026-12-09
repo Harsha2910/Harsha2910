@@ -7,9 +7,9 @@ I hold a Master's degree in Data Science from Indiana University Bloomington and
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/Harsha2910/Harsha2910/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/Harsha2910/Harsha2910/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Harsha2910&show_icons=true&include_all_commits=true&theme=dracula" height="150" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsha2910&layout=compact&langs_count=5&theme=dracula" height="150" alt="Most used languages" />
 </div>
 
 ###
