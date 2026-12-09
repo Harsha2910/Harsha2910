@@ -1,4 +1,6 @@
-<h2 align="left">Hi 👋! I'm Harshavardhan Reddy, a Data Science graduate from Indiana University Bloomington, passionate about Artificial Intelligence, Machine Learning, and building intelligent data driven solutions.</h2>
+<h2 align="left">Hi 👋! I'm Harshavardhan Reddy</h2>
+
+<h3 align="left">Data Science | AI & Machine Learning | Generative AI</h3>
 <h3 align="left">About Me</h3>
 
 <p align="left">
